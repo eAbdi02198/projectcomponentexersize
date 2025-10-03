@@ -1,0 +1,23 @@
+{
+    "cardinfos": [
+      {
+        "id": 1,
+        "image": "/images/1.png",
+        "text": "کتونی 1",
+        "price": "300_000"
+      },
+      {
+        "id": 2,
+      
+        "text": "کتونی 2",
+        "price": "400_000"
+      },
+      {
+        "id": 3,
+        "image": "/images/3.jpg",
+        "text": "کتونی 3",
+        "price": "500_000"
+      }
+    ]
+  }
+  
