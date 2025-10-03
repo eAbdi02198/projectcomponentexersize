@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/projectcomponentexersize/static/css/main.ab96d54f.css",
+    "main.js": "/projectcomponentexersize/static/js/main.ab80b51c.js",
+    "static/media/hero-bg.jpg": "/projectcomponentexersize/static/media/hero-bg.73c37175ba0b271d7678.jpg",
+    "static/media/PoppinsLatin-BlackItalic.ttf": "/projectcomponentexersize/static/media/PoppinsLatin-BlackItalic.91a81de812b29c6d7688.ttf",
+    "index.html": "/projectcomponentexersize/index.html",
+    "main.ab96d54f.css.map": "/projectcomponentexersize/static/css/main.ab96d54f.css.map",
+    "main.ab80b51c.js.map": "/projectcomponentexersize/static/js/main.ab80b51c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab96d54f.css",
+    "static/js/main.ab80b51c.js"
+  ]
+}
